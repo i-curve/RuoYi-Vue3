@@ -189,7 +189,7 @@
           <img :src="google.dataimg" style="width: 200px; height: 200px" />
         </el-form-item>
         <el-form-item label="谷歌认证码" prop="code">
-          <el-input v-model="google.form.code" placeholder="请输入认证码" style="width: 300px" />
+          <el-input v-model="google.form.code" auto-complete="one-time-code" placeholder="请输入认证码" style="width: 300px" />
         </el-form-item>
         <div style="margin-left: 70px">如果不能扫码, 请复制下面秘钥: <br/><br/>{{ google.form.googleSecret }}</div>
       </el-form>

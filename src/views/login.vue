@@ -44,11 +44,11 @@
         <el-input
           v-model="loginForm.code"
           type="text"
-          auto-complete="off"
+          auto-complete="one-time-code"
           placeholder="谷歌验证码"
           @keyup.enter.native="handleLogin"
         >
-          <svg-icon slot="prefix" icon-class="validCode" class="el-input__icon input-icon" />
+          <template #prefix><svg-icon icon-class="validCode" class="el-input__icon input-icon" /></template>
         </el-input>
       </el-form-item>
       <el-checkbox v-model="loginForm.rememberMe" style="margin:0px 0px 25px 0px;">记住密码</el-checkbox>
